@@ -76,7 +76,7 @@
     "ember-cli-htmlbars": "^6.2.0",
     "ember-get-config": "^2.0.0",
     "find-yarn-workspace-root": "^2.0.0",
-    "glob": "^10.3.3"
+    "glob": "^14.0.6"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.21.3",
